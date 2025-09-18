@@ -1,0 +1,95 @@
+.cantons {
+  background: var(--light-gray);
+}
+
+.cantons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.canton-card {
+  background: var(--white);
+  border-radius: var(--border-radius);
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.canton-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(135deg, var(--primary-red), var(--primary-red-light));
+  transform: scaleX(0);
+  transition: var(--transition);
+}
+
+.canton-card:hover::before {
+  transform: scaleX(1);
+}
+
+.canton-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-hover);
+}
+
+.canton-header {
+  margin-bottom: 24px;
+}
+
+.canton-badge {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--primary-red), var(--primary-red-dark));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px;
+  box-shadow: 0 4px 15px rgba(229, 57, 53, 0.3);
+}
+
+.canton-code {
+  color: var(--white);
+  font-weight: 700;
+  font-size: 18px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.canton-name {
+  font-size: 1.5rem;
+  color: var(--dark-bg);
+  margin-bottom: 0;
+}
+
+.canton-description {
+  color: var(--medium-gray);
+  line-height: 1.7;
+  font-size: 1rem;
+  text-align: center;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .cantons-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  
+  .canton-card {
+    padding: 24px 20px;
+  }
+  
+  .canton-description {
+    font-size: 0.95rem;
+  }
+}
