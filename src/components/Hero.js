@@ -20,8 +20,7 @@ const Hero = () => {
               <span className="highlight"> Commence Ici</span>
             </h1>
             <p className="hero-subtitle">
-              Découvrez les meilleures opportunités d'emploi en Suisse. 
-              Plus de 10,000 offres d'emploi vous attendent.
+              Découvrez des opportunités uniques et propulsez votre carrière avec Swiss Jobs, votre partenaire de confiance pour l'emploi en Suisse.
             </p>
           </div>
 

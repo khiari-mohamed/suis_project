@@ -117,20 +117,22 @@ const Testimonials = () => {
           display: 'flex',
           justifyContent: 'center',
           marginBottom: '50px',
-          gap: '20px'
+          gap: '15px',
+          flexWrap: 'wrap',
+          padding: '0 10px'
         }}>
           <button
             onClick={() => setActiveTab('candidates')}
             style={{
               display: 'flex',
               alignItems: 'center',
-              gap: '10px',
-              padding: '15px 30px',
+              gap: '8px',
+              padding: '12px 20px',
               background: activeTab === 'candidates' ? '#fff' : 'rgba(255,255,255,0.2)',
               color: activeTab === 'candidates' ? '#333' : '#fff',
               border: 'none',
               borderRadius: '50px',
-              fontSize: '1.1rem',
+              fontSize: '0.95rem',
               fontWeight: '600',
               cursor: 'pointer',
               transition: 'all 0.3s ease',
@@ -146,13 +148,13 @@ const Testimonials = () => {
             style={{
               display: 'flex',
               alignItems: 'center',
-              gap: '10px',
-              padding: '15px 30px',
+              gap: '8px',
+              padding: '12px 20px',
               background: activeTab === 'clients' ? '#fff' : 'rgba(255,255,255,0.2)',
               color: activeTab === 'clients' ? '#333' : '#fff',
               border: 'none',
               borderRadius: '50px',
-              fontSize: '1.1rem',
+              fontSize: '0.95rem',
               fontWeight: '600',
               cursor: 'pointer',
               transition: 'all 0.3s ease',
@@ -168,10 +170,11 @@ const Testimonials = () => {
         {/* Testimonials Grid */}
         <div style={{
           display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(350px, 1fr))',
-          gap: '30px',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: '20px',
           maxWidth: '1100px',
-          margin: '0 auto'
+          margin: '0 auto',
+          padding: '0 10px'
         }}>
           {activeTab === 'candidates' ? (
             candidateTestimonials.map((testimonial, index) => (

@@ -11,7 +11,7 @@ const MediaMentions = () => {
   ];
 
   return (
-    <section style={{ padding: '80px 0 0 0', background: '#f8f9fa' }}>
+    <section style={{ padding: '80px 10px 0 10px', background: '#f8f9fa' }}>
       {/* Section Title */}
       <div style={{ 
         textAlign: 'center', 
@@ -19,11 +19,16 @@ const MediaMentions = () => {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        gap: '15px'
+        gap: '15px',
+        flexWrap: 'wrap',
+        padding: '0 10px'
       }}>
-        <FiAward style={{ fontSize: '3rem', color: '#e53935' }} />
+        <FiAward style={{ 
+          fontSize: 'clamp(2rem, 5vw, 3rem)', 
+          color: '#e53935' 
+        }} />
         <h2 style={{
-          fontSize: '3rem',
+          fontSize: 'clamp(1.8rem, 5vw, 3rem)',
           color: '#333',
           margin: '0',
           fontFamily: 'Montserrat, sans-serif',
@@ -33,9 +38,9 @@ const MediaMentions = () => {
       
       <div style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(4, 1fr)',
-        gridTemplateRows: 'repeat(2, 400px)',
-        gap: '0',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+        gridAutoRows: 'minmax(300px, auto)',
+        gap: '2px',
         maxWidth: '100%'
       }}>
         {/* Row 1 */}

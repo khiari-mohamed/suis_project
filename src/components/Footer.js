@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FiMail, FiPhone, FiMapPin, FiFacebook, FiTwitter, FiLinkedin, FiInstagram } from 'react-icons/fi';
+import { FiMail, FiPhone, FiMapPin, FiLinkedin, FiInstagram } from 'react-icons/fi';
 import './Footer.css';
 
 const Footer = () => {
@@ -21,16 +21,10 @@ const Footer = () => {
               Nous connectons les talents exceptionnels avec les entreprises innovantes.
             </p>
             <div className="social-links">
-              <a href="https://facebook.com" className="social-link">
-                <FiFacebook />
-              </a>
-              <a href="https://twitter.com" className="social-link">
-                <FiTwitter />
-              </a>
-              <a href="https://linkedin.com" className="social-link">
+              <a href="https://www.linkedin.com/company/swissjobs-fr" className="social-link" target="_blank" rel="noopener noreferrer">
                 <FiLinkedin />
               </a>
-              <a href="https://instagram.com" className="social-link">
+              <a href="https://www.instagram.com/swissjobs.fr/" className="social-link" target="_blank" rel="noopener noreferrer">
                 <FiInstagram />
               </a>
             </div>
@@ -68,11 +62,11 @@ const Footer = () => {
             <div className="contact-info">
               <div className="contact-item">
                 <FiMail />
-                <span>contact@swissjobs.fr</span>
+                <a href="mailto:contact@swissjobs.fr" style={{ color: 'inherit', textDecoration: 'none' }}>contact@swissjobs.fr</a>
               </div>
               <div className="contact-item">
                 <FiPhone />
-                <span>09 60 07 72 19</span>
+                <a href="https://wa.me/33960077219" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>09 60 07 72 19</a>
               </div>
               <div className="contact-item">
                 <FiMapPin />

@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FiTarget, FiShield, FiUsers, FiEye, FiZap, FiTrendingUp, FiMapPin, FiPhone, FiMail, FiLinkedin, FiTwitter, FiFacebook, FiHeart, FiStar, FiAward } from 'react-icons/fi';
+import { FiTarget, FiShield, FiUsers, FiEye, FiZap, FiTrendingUp, FiMapPin, FiPhone, FiMail, FiLinkedin, FiInstagram, FiHeart, FiStar, FiAward } from 'react-icons/fi';
 
 const APropos = () => {
   const [windowWidth, setWindowWidth] = useState(typeof window !== 'undefined' ? window.innerWidth : 1200);
@@ -549,30 +549,52 @@ const APropos = () => {
             justifyContent: 'center',
             gap: '30px'
           }}>
-            {[FiLinkedin, FiTwitter, FiFacebook].map((Icon, index) => (
-              <div key={index} style={{
-                width: '60px',
-                height: '60px',
-                background: 'rgba(255,255,255,0.1)',
-                borderRadius: '50%',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                cursor: 'pointer',
-                transition: 'all 0.3s ease',
-                backdropFilter: 'blur(10px)'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.background = 'rgba(255,255,255,0.2)';
-                e.currentTarget.style.transform = 'translateY(-5px) scale(1.1)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.background = 'rgba(255,255,255,0.1)';
-                e.currentTarget.style.transform = 'translateY(0) scale(1)';
-              }}>
-                <Icon style={{ fontSize: '1.5rem', color: '#fff' }} />
-              </div>
-            ))}
+            <a href="https://www.linkedin.com/company/swissjobs-fr" target="_blank" rel="noopener noreferrer" style={{
+              width: '60px',
+              height: '60px',
+              background: 'rgba(255,255,255,0.1)',
+              borderRadius: '50%',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              cursor: 'pointer',
+              transition: 'all 0.3s ease',
+              backdropFilter: 'blur(10px)',
+              textDecoration: 'none'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'rgba(255,255,255,0.2)';
+              e.currentTarget.style.transform = 'translateY(-5px) scale(1.1)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'rgba(255,255,255,0.1)';
+              e.currentTarget.style.transform = 'translateY(0) scale(1)';
+            }}>
+              <FiLinkedin style={{ fontSize: '1.5rem', color: '#fff' }} />
+            </a>
+            <a href="https://www.instagram.com/swissjobs.fr/" target="_blank" rel="noopener noreferrer" style={{
+              width: '60px',
+              height: '60px',
+              background: 'rgba(255,255,255,0.1)',
+              borderRadius: '50%',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              cursor: 'pointer',
+              transition: 'all 0.3s ease',
+              backdropFilter: 'blur(10px)',
+              textDecoration: 'none'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'rgba(255,255,255,0.2)';
+              e.currentTarget.style.transform = 'translateY(-5px) scale(1.1)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'rgba(255,255,255,0.1)';
+              e.currentTarget.style.transform = 'translateY(0) scale(1)';
+            }}>
+              <FiInstagram style={{ fontSize: '1.5rem', color: '#fff' }} />
+            </a>
           </div>
         </div>
       </section>

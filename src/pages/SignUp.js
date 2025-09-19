@@ -47,7 +47,7 @@ const SignUp = () => {
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
-      padding: '20px',
+      padding: windowWidth <= 480 ? '100px 15px 20px 15px' : '80px 20px 20px 20px',
       position: 'relative',
       overflow: 'hidden'
     }}>
@@ -95,7 +95,7 @@ const SignUp = () => {
         background: 'rgba(255, 255, 255, 0.05)',
         backdropFilter: 'blur(20px)',
         borderRadius: '25px',
-        padding: windowWidth <= 768 ? '40px 30px' : '50px 40px',
+        padding: windowWidth <= 480 ? '30px 20px' : windowWidth <= 768 ? '40px 30px' : '50px 40px',
         width: '100%',
         maxWidth: '550px',
         border: '1px solid rgba(255, 255, 255, 0.1)',
@@ -118,7 +118,7 @@ const SignUp = () => {
             <FiUserPlus style={{ fontSize: '2.5rem', color: '#fff' }} />
           </div>
           <h1 style={{
-            fontSize: '2.5rem',
+            fontSize: windowWidth <= 480 ? '2rem' : '2.5rem',
             background: 'linear-gradient(135deg, #e53935, #8e24aa)',
             backgroundClip: 'text',
             WebkitBackgroundClip: 'text',
